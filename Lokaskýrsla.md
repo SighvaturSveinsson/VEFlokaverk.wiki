@@ -11,4 +11,4 @@ Verkefnið er deploy-að á Heroku
 ## Greiningar, hannanir, lýsingar og skýring á afturð
 Þegar ég var að byrja á verkefninu fór ég aðeins yfir kóðann sem fylgdi á bottle síðunni og ákvað hvernig ég ætlaði eð gera þetta verkefni og endði á þessu sem ég gerði
 ## Hver eru næstu skref, ókláruð verkefni, endurbætur o.s.frv
-Ég ætlaði að bæta við að það væri hægt að sjá bara opin eða lokuð todo. Ég ætlaði líka að reyna að gera síðuna flottari en ég er ekki góðir með ccs og hafði ekki tíma í það.
+Ég ætlaði að bæta við að það væri hægt að sjá bara opin eða lokuð todo. Ég ætlaði líka að reyna að gera síðuna flottari en ég er ekki góður með CSS og hafði ekki tíma í það.
