@@ -3,7 +3,7 @@ Sighvatur Sveinsson
 ## Verkefnislýsing
 Þetta er ToDo verkefnið
 ## Tæknileg atriði
-Er að nota PYmysql plugin til að tengja við gagnagrunn, templates, css, form, og bottle-py.
+Er að nota templates, css, form, og bottle-py. Ég notaði líka pymysql plugin-ið til að tengja við gagnagrunn
 Verkefnið er deploy-að á Heroku
 ## Verkskipting / dagbók
 Ég var einn að vinna þetta verkefni.
