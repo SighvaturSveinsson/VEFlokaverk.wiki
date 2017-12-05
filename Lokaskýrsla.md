@@ -6,5 +6,5 @@ Sighvatur Sveinsson
 Er að nota PYmysql plugin til að tengja við gagnagrunn, templates, css, form, og bottle-py.
 Verkefnið er deploy-að á Heroku
 ## Verkskipting / dagbók
-Ég var einn að vinna þetta verkefni
+Ég var einn að vinna þetta verkefni.
 Ég byrjaði að vinna þetta í fyrsta tímanum sem við byrjuðum á þessu og þetta tók alla tímana og smá heimavinnu alveg til 2. Des 
